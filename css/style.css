@@ -520,3 +520,6 @@ img.id-photo{display:block;padding:0}
 .cform-note{margin:0;font-size:14px;color:#5e4f55;min-height:1.2em}
 .cform-note.err{color:#c2185b;font-weight:700}
 @media(max-width:720px){.contact-row{grid-template-columns:minmax(0,1fr)}.cf-2{grid-template-columns:minmax(0,1fr)}.contact .flip{order:-1;width:140px}}
+
+/* nom toujours noir, même en mode sombre / navigateur Instagram */
+.h-last{color:#151012 !important;-webkit-text-fill-color:#151012 !important}
