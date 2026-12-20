@@ -91,6 +91,23 @@ const PROJETS = [
     links: [{ l: 'Regarder sur YouTube', u: 'https://youtu.be/4NXbRerS5s4' }]
   },
   {
+    id: 'film-mariage',
+    t: 'Film de mariage',
+    s: 'Montage vidéo · motion design',
+    cat: ['video'],
+    img: 'img/mariage.jpg',
+    tags: ['Vidéo', 'Montage', 'Animation'],
+    court: "Un film de 7 minutes pour le mariage de ma cousine : l'histoire du couple racontée avec un camion animé et leurs photos.",
+    ctx: "Un projet personnel : créer une vidéo à projeter pour le mariage de ma cousine, qui retrace l'histoire du couple, de l'enfance jusqu'au jour J.",
+    role: "Conception de l'idée et montage complet : un camion animé fait le fil rouge et traverse les étapes de leur vie (la ville, la nuit, la Savoie, jusqu'à l'église), entre lesquelles s'enchaînent les photos et les vidéos de famille, avec la musique et un générique de fin.",
+    res: "Un film de 7 minutes projeté au mariage, qui a beaucoup plu aux mariés et à la famille.",
+    outils: 'Logiciel de montage, animation',
+    date: 'Décembre 2026',
+    equipe: 'Projet individuel',
+    gallery: [{ src: 'img/mariage-savoie.jpg', alt: 'Le camion animé traverse la Savoie sous la neige' }, { src: 'img/mariage-fin.jpg', alt: 'Le générique de fin du film' }],
+    links: [{ l: 'Regarder sur YouTube', u: 'https://youtu.be/hGVsVpiSUIs' }]
+  },
+  {
     id: 'automne-edit',
     t: 'Automne Edit',
     s: 'Site éditorial mode',
