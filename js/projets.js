@@ -54,7 +54,7 @@ const PROJETS = [
     outils: 'Figma, HTML, Bootstrap, CSS, GitHub',
     date: 'Décembre 2026',
     equipe: 'Projet de groupe (4 personnes)',
-    links: [{ l: 'Voir la maquette sur Figma', u: '#' }]   // remplace # par le lien de la maquette Figma
+    links: [{ l: 'Visiter le site', u: 'https://ridewithme.infinityfreeapp.com/' }, { l: 'Voir la maquette sur Figma', u: '#' }]   // remplace # par le lien de la maquette Figma
   },
   {
     id: 'conciergerie-reseaux',
