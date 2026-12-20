@@ -41,6 +41,22 @@ const PROJETS = [
     links: [{ l: 'Visiter le site', u: 'https://conciergerie-arlesienne.netlify.app/' }]
   },
   {
+    id: 'ride-with-me',
+    t: 'Ride with me',
+    s: 'Covoiturage étudiant · SAÉ 301/303',
+    cat: ['web', 'design'],
+    img: 'img/ride-with-me.jpg',
+    tags: ['Web', 'Bootstrap', 'Travail en équipe'],
+    court: "Un site de covoiturage pour les étudiants de l'IUT d'Arles : chercher un trajet, en proposer un et contacter le conducteur.",
+    ctx: "Projet de groupe en BUT MMI (SAÉ 301/303) : créer un portail de covoiturage réservé aux étudiants de l'IUT d'Arles, pour qu'ils partagent leurs trajets vers l'IUT, la gare ou le centre-ville. Sur le site, on peut chercher un trajet par départ, arrivée et date, puis filtrer les résultats selon ses préférences (musique, animaux, non-fumeur…). Chaque annonce montre le trajet sur une carte et permet de contacter le conducteur par e-mail ou par téléphone. Une fois inscrit avec son adresse étudiante, on peut aussi proposer un trajet ponctuel ou régulier, gérer ses annonces et personnaliser son profil.",
+    role: "Création du persona passager, des wireframes et de la maquette Figma en version mobile, puis développement en HTML, Bootstrap et CSS : pages d'inscription et de connexion, mentions légales, bandeau de l'accueil et mise en forme des pages profil et publier, aux couleurs de la charte.",
+    res: "Un site responsive, pensé d'abord pour le téléphone, que nous avons mis en ligne et présenté à l'oral.",
+    outils: 'Figma, HTML, Bootstrap, CSS, GitHub',
+    date: 'Décembre 2026',
+    equipe: 'Projet de groupe (4 personnes)',
+    links: [{ l: 'Voir la maquette sur Figma', u: '#' }]   // remplace # par le lien de la maquette Figma
+  },
+  {
     id: 'conciergerie-reseaux',
     t: 'Conciergerie · réseaux',
     s: 'Instagram & TikTok',
